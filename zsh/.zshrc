@@ -221,3 +221,7 @@ if [[ $OSTYPE != darwin* ]]; then
 
   export PROMPT_EOL_MARK=""
 fi
+
+
+# Added by Antigravity CLI installer
+export PATH="/Users/lopah/.local/bin:$PATH"

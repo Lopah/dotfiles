@@ -109,3 +109,7 @@ elif [ "$SSH_AUTH_SOCK" ] && [ "$agent_run_state" = 1 ] && [ -f ~/.ssh/rsa_id ];
 fi
 
 unset env
+
+
+# Added by Antigravity CLI installer
+export PATH="/Users/lopah/.local/bin:$PATH"
